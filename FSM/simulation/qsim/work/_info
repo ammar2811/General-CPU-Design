@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dG:\My Drive\Fall 2024\Digital Systems\Labs\Lab 6\Lab 6\FSM\simulation\qsim
+vFSM
+Z1 !s100 NNJe_Z[ON@`JBjzG6;Y;S1
+Z2 I^A8IeoB>JWHO^WFh8<^9`2
+Z3 VnjzTcdH;0OzHN@^zK<`?d2
+Z4 dG:\My Drive\Fall 2024\Digital Systems\Labs\Lab 6\Lab 6\FSM\simulation\qsim
+Z5 w1734043981
+Z6 8FSM.vo
+Z7 FFSM.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|FSM.vo|
+Z10 o-work work -O0
+Z11 n@f@s@m
+!i10b 1
+!s85 0
+Z12 !s108 1734043982.542000
+Z13 !s107 FSM.vo|
+!s101 -O0
+vFSM_vlg_check_tst
+!i10b 1
+Z14 !s100 E2?FL>AnC;HZn5h0ICbGX0
+Z15 IiO]=:W5B7;VBFR:kAzdHQ1
+Z16 V<i^W0_j6KVF^CP5z;2j;>0
+R4
+Z17 w1734043980
+Z18 8FSM.vt
+Z19 FFSM.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z20 !s108 1734043982.857000
+Z21 !s107 FSM.vt|
+Z22 !s90 -work|work|FSM.vt|
+!s101 -O0
+R10
+Z23 n@f@s@m_vlg_check_tst
+vFSM_vlg_sample_tst
+!i10b 1
+Z24 !s100 OORGA8KU5bnH6b1Z;C^PQ1
+Z25 IU0;:UN5Nm`UYCE?WUURCa3
+Z26 V8=ee6Vi23T;HY6>BhlhM[0
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@f@s@m_vlg_sample_tst
+vFSM_vlg_vec_tst
+!i10b 1
+Z28 !s100 hgaW7Ihnje4LRmE`bz00R3
+Z29 I`agbgOo[FK4QBjzfCUGPn1
+Z30 VQXU`if7O5mNhI[hi^JE;M3
+R4
+R17
+R18
+R19
+Z31 L0 289
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z32 n@f@s@m_vlg_vec_tst

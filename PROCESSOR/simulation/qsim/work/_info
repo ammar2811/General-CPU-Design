@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dG:\My Drive\Fall 2024\Digital Systems\Labs\Lab 6\Lab 6\PROCESSOR\simulation\qsim
+vPROCESSOR
+Z1 IB9;zUO9f;;NI:4HLfKzEn2
+Z2 V8<D]nzk`<KA9:BEPeFSUE2
+Z3 dG:\My Drive\Fall 2024\Digital Systems\Labs\Lab 6\Lab 6\PROCESSOR\simulation\qsim
+Z4 w1734044768
+Z5 8PROCESSOR.vo
+Z6 FPROCESSOR.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 n@p@r@o@c@e@s@s@o@r
+!i10b 1
+Z10 !s100 ZS3Hh0U0bk_i23nlbA1dO2
+!s85 0
+Z11 !s108 1734044769.488000
+Z12 !s107 PROCESSOR.vo|
+Z13 !s90 -work|work|PROCESSOR.vo|
+!s101 -O0
+vPROCESSOR_vlg_check_tst
+!i10b 1
+!s100 Ef[?9o:FzZfdI1n:nJmN_3
+IV^c[`9E;BRRkXF47;OhLG0
+Vc]EhBKz93PL79iQ4Q@JhK3
+R3
+Z14 w1734044767
+Z15 8PROCESSOR.vt
+Z16 FPROCESSOR.vt
+L0 67
+R7
+r1
+!s85 0
+31
+Z17 !s108 1734044769.915000
+Z18 !s107 PROCESSOR.vt|
+Z19 !s90 -work|work|PROCESSOR.vt|
+!s101 -O0
+R8
+n@p@r@o@c@e@s@s@o@r_vlg_check_tst
+vPROCESSOR_vlg_sample_tst
+!i10b 1
+!s100 [CO^[j3lCSS@fFjfU1]kS1
+Ie[DX2H@RO?mI0ROi:_2oA1
+VbZ3m<N1G`8>hBDIHeNS1:2
+R3
+R14
+R15
+R16
+L0 29
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+n@p@r@o@c@e@s@s@o@r_vlg_sample_tst
+vPROCESSOR_vlg_vec_tst
+!i10b 1
+!s100 dg94M600DWD1MoBJOe70b2
+I@0cLWkRSz1=CHJX<jnQZH2
+VzJXi3k6M64i]238C2JeYQ1
+R3
+R14
+R15
+R16
+L0 805
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+n@p@r@o@c@e@s@s@o@r_vlg_vec_tst

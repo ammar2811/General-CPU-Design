@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\ayaan\Desktop\Lab 6\FINALPROCESSOR\simulation\qsim
+vFINALPROCESSOR
+Z1 I6WWlPiGFCYE]1h;]4PUSU0
+Z2 V@Td@A3niSh7YHfEEUgWVc2
+Z3 dG:\My Drive\Fall 2024\Digital Systems\Labs\Lab 6\Lab 6\FINALPROCESSOR\simulation\qsim
+Z4 w1734045823
+Z5 8FINALPROCESSOR.vo
+Z6 FFINALPROCESSOR.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|FINALPROCESSOR.vo|
+Z9 o-work work -O0
+Z10 n@f@i@n@a@l@p@r@o@c@e@s@s@o@r
+!i10b 1
+Z11 !s100 o`Mm=?gif?1Hmdi0obmhN1
+!s85 0
+Z12 !s108 1734045825.105000
+Z13 !s107 FINALPROCESSOR.vo|
+!s101 -O0
+vFINALPROCESSOR_vlg_check_tst
+!i10b 1
+!s100 N74Diag1]M6klLQ;GbN[N1
+IfNoGoTLj1::Jl`B=4VQ;k1
+VKLDlHB:QRM6caFPBD668W1
+R3
+Z14 w1734045822
+Z15 8FINALPROCESSOR.vt
+Z16 FFINALPROCESSOR.vt
+L0 67
+R7
+r1
+!s85 0
+31
+Z17 !s108 1734045825.533000
+Z18 !s107 FINALPROCESSOR.vt|
+Z19 !s90 -work|work|FINALPROCESSOR.vt|
+!s101 -O0
+R9
+Z20 n@f@i@n@a@l@p@r@o@c@e@s@s@o@r_vlg_check_tst
+vFINALPROCESSOR_vlg_sample_tst
+!i10b 1
+Z21 !s100 f[f6YIfoQ_ZSXgc1gAamn2
+Z22 I`GM>FORAE2OfS@nn34Dcb2
+Z23 V>bnf`Mz>0]<3W=YLAC4jY2
+R3
+R14
+R15
+R16
+L0 29
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R9
+Z24 n@f@i@n@a@l@p@r@o@c@e@s@s@o@r_vlg_sample_tst
+vFINALPROCESSOR_vlg_vec_tst
+!i10b 1
+!s100 bM7YQZeeMJM^YN7]=E?lS2
+Iz2M8NM8BSA=4dD7=McfVS1
+Z25 VOQ62li>ZILQLH[j75c5I22
+R3
+R14
+R15
+R16
+L0 699
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R9
+Z26 n@f@i@n@a@l@p@r@o@c@e@s@s@o@r_vlg_vec_tst
