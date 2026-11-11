@@ -18,7 +18,7 @@ It was built as part of the COE328: Digital Systems course (Lab 6).
 - **ALU Core:** Executes the selected operation on inputs and outputs 8-bit result
 - **Display:** Outputs shown in simulation waveforms and on physical 7-segment displays
 
-- ## 🚀 Setup
+## 🚀 Setup
 1. Install Intel Quartus Prime (Lite or Standard Edition)
 2. Clone this repository
 3. Open the `.qpf` project file in Quartus
